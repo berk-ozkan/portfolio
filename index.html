@@ -2,16 +2,24 @@
 <html lang="en">
 <head>
 	<meta charset="utf-8"/>
-	<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
-	<title>Berk Ozkan | Resume</title>
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Berk Ozkan | Mechanical Engineering Portfolio</title>
+	<meta name="description" content="Berk Ozkan – final-year Mechanical Engineering student at the University of Surrey. Engineering projects, site experience in HVAC and fire protection, and CV.">
 
-	<!-- STILLER -->
+	<!-- STYLES -->
 	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.5.0/css/all.min.css" integrity="sha512-QfDd74mlg8afgSqm3Vq2Q65e9b3xMhJB4GZ9OcHDVy1hZ6pqBJPWWnMsKDXM7NINoKqJANNGBuVRIpIJ5dogfA==" crossorigin="anonymous" referrerpolicy="no-referrer"/>
 	<link rel="stylesheet" href="assets/css/bootstrap.min.css" type="text/css">
 	<link rel="stylesheet" href="assets/css/slick.css" type="text/css">
 	<link rel="stylesheet" href="assets/css/simplebar.css" type="text/css">
 	<link rel="stylesheet" href="assets/css/magnific-popup.css" type="text/css">
 	<link rel="stylesheet" href="assets/css/style.css" type="text/css">
+	<style>
+		.blog-item .details ul { padding-left: 1.2rem; margin-bottom: 0; }
+		.blog-item .details .role { font-weight: 500; color: #33303e; }
+		.blog-item .details .links a { margin-right: 1rem; white-space: nowrap; }
+		.blog-item .thumb img { width: 100%; }
+		.tag-line { font-size: 14px; color: #716e79; }
+	</style>
 </head>
 
 <body>
@@ -20,7 +28,7 @@
 
 	<header class="mobile-header">
 		<div class="menu-icon">
-			<button>
+			<button aria-label="Open menu">
 				<span></span>
 			</button>
 		</div>
@@ -29,89 +37,75 @@
 	<header class="header d-flex align-content-between flex-wrap">
 
 		<div class="site-logo">
-			<a href="index.html" class="avatar">
-				<img src="assets/img/profilepic_1.jpg"/>
-			</a>
 			<h2 class="name">Berk Ozkan</h2>
-			<span class="slogan">Student</span>
+			<span class="slogan">Mechanical Engineering Student</span>
 		</div>
 
 		<nav>
 			<ul class="main-menu anchor-menu">
-
 				<li><a href="#home">Home</a></li>
 				<li><a href="#about">About</a></li>
-				<li><a href="#education">Education</a></li>
+				<li><a href="#projects">Projects</a></li>
 				<li><a href="#experience">Experience</a></li>
-				<li><a href="#enrichment">Academic Enrichment</a></li>
-				<li><a href="#sports">Sports</a></li>
-				<li><a href="#volunteering">Volunteering</a></li>
+				<li><a href="#education">Education</a></li>
 				<li><a href="#skills">Skills</a></li>
 				<li><a href="#contact">Contact</a></li>
-
 			</ul>
 		</nav>
 
 		<div class="footer">
 			<ul class="social-icons list-inline mb-3">
-				<li class="list-inline-item"><a href="https://github.com/berk-ozkan" target="_blank"><i class="fab fa-github"></i></a></li>
-				<li class="list-inline-item"><a href="https://www.linkedin.com/in/berkozkan2005/" class="linkedin" target="_blank"><i class="fab fa-linkedin"></i></a></li>
+				<li class="list-inline-item"><a href="https://www.linkedin.com/in/berkozkan2005/" class="linkedin" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a></li>
+				<li class="list-inline-item"><a href="https://github.com/berk-ozkan" class="github" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a></li>
+				<li class="list-inline-item"><a href="mailto:berkozkan2005@gmail.com" aria-label="Email"><i class="fa fa-envelope"></i></a></li>
 			</ul>
 		</div>
 	</header>
 
 	<main class="content">
 
-		<!-- BÖLÜM: HOME -->
+		<!-- SECTION: HOME -->
 		<section id="home" class="hero p-5 animated-section d-flex align-items-center">
 
 			<div class="contact-info">
 				<ul class="list-unstyled list-inline">
-					<li class="list-inline-item"><span class="fa fa-envelope align-middle"></span>berkzkn22@gmail.com</li>
+					<li class="list-inline-item"><span class="fa fa-envelope align-middle"></span>berkozkan2005@gmail.com</li>
+					<li class="list-inline-item"><span class="fa fa-map-marker-alt align-middle"></span>Guildford, UK</li>
 				</ul>
 			</div>
 			<div class="container-fluid">
-
 				<div class="intro">
-
-					<!-- KISA BİLGİ -->
 					<h1 class="mb-4 mt-3">Hello! I'm Berk Ozkan.</h1>
 					<p class="mb-4">
-						As a high school senior and aspiring engineer, I enjoy setting goals for myself and one of my goals is to be present digitally on the net. Another goal of mine is to develop both my engineering and computing skills as much as possible to be more effective in my academic and professional lives. I prepared this profile in my GitHub account to upload the code of the project I prepared under an instructor's supervision. The reason why I share them is my wish to present my endeavours for critique. All comments are welcome.
-						</p>
-
+						Final-year Mechanical Engineering student at the University of Surrey, with hands-on site experience in HVAC and fire protection installation. I enjoy taking designs from CAD to a working, tested prototype. I am looking for a graduate engineering role from 2027 in building services (MEP), automotive or energy.
+					</p>
 					<div class="mt-4">
 						<a href="assets/documents/Berk-Ozkan-CV.pdf" target="_blank" class="btn btn-default">Download CV<i class="fa fa-download"></i></a>
+						<a href="#projects" class="btn btn-text section-link ms-3">View projects<i class="fa fa-arrow-right"></i></a>
 					</div>
 				</div>
 			</div>
 
 		</section>
 
-		<!-- BÖLÜM: ABOUT -->
+		<!-- SECTION: ABOUT -->
 		<section id="about" class="animated-section">
-			<div class="section-inner">
+			<div class="section-inner" data-simplebar>
 				<div class="container-fluid">
 
-					<!-- BAŞLIK -->
 					<h2 class="section-title">About</h2>
 
-
-					<div class="about-pic clearfix">
-						<!-- PROFİL RESMİ -->
-						<img src="assets/img/profilepic_1_full.jpg" class="img-fluid"/>
-					</div>
-
-					<div class="about-info clearfix">
+					<div class="about-info clearfix" style="margin-left:0">
 						<div class="rounded bg-white p-4">
-
-							<!-- ALT BAŞLIK -->
 							<h3 class="mt-0 mb-2">Hello!</h3>
-
-							<!-- METİN -->
+							<p>
+								I am a final-year BEng Mechanical Engineering student at the University of Surrey, graduating in June 2027. I grew up around construction sites: my family runs a mechanical installation contractor in Turkey, where I completed site internships and now help prepare tender documents alongside my studies.
+							</p>
+							<p>
+								At university I have designed, built and tested robots in team projects, and I am currently working on the energy storage system of an autonomous EV charging robot and an industry-sponsored project on the ageing of composite materials.
+							</p>
 							<p class="mb-0">
-								As a private high school senior in Izmir/Turkey, I am predicted to graduate in June 2024. I pursue the Science and Math concentration at my school, and Mathematics and Physics are my favourite courses. I am aiming to improve my skill set in both practical and academic contexts. For this reason, I regularly work in my family’s company (an engineering subcontractor company) in the summers and gain new professional skills.  Because of my age, I am rarely allowed to enter construction areas and only when I am under supervision, therefore I generally work in the office. The construction area gives me the excitement of being in the middle of the action; hearing the ambient sounds reminds me of an orchestra performance.
-								<br><br>I want to be an engineer (especially in the mechanical, industrial or energy fields) not just because of its highly scientific structure but also because it lets one feel that joy of action. I hope to pursue an engineering degree in an international setting to have a broad perspective on the discipline. This will also help me improve my foreign language skills (English B2 and French B1) through interaction with my prospective peers from different countries and acquire German which is one of the foreign languages that I want to learn very much.
+								I am interested in building services (MEP), automotive and energy engineering. Outside engineering I play tennis (licensed junior player 2013–2016), go to the gym and run.
 							</p>
 						</div>
 					</div>
@@ -120,36 +114,251 @@
 			</div>
 		</section>
 
-		<!-- BÖLÜM: EDUCATION -->
-		<section id="education" class="animated-section">
-			<div class="section-inner">
+		<!-- SECTION: PROJECTS -->
+		<section id="projects" class="animated-section">
+			<div class="section-inner" data-simplebar>
 				<div class="container-fluid">
 
-					<!-- BAŞLIK -->
+					<h2 class="section-title">Projects</h2>
+
+					<div class="row gy-4">
+
+						<!-- Project: EV charging robot -->
+						<div class="col-md-6">
+							<div class="blog-item rounded bg-white">
+								<div class="thumb">
+									<a href="assets/img/projects/ev_fig1.png" target="_blank" rel="noopener">
+										<img src="assets/img/projects/proj_ev.jpg" alt="Simulated cell temperature for four cooling concepts and battery state of charge over a working day"/>
+									</a>
+								</div>
+								<div class="details">
+									<ul class="list-inline meta mb-2 mt-0">
+										<li class="list-inline-item"><i class="fa fa-calendar"></i> Sep 2026 – present</li>
+										<li class="list-inline-item"><i class="fa fa-users"></i> Team of 8</li>
+									</ul>
+									<h4 class="my-0 title">Autonomous Mobile EV Charging Robot</h4>
+									<p class="tag-line mb-2">Group Design Project, Year 3 · energy storage &amp; thermal management lead</p>
+									<ul>
+										<li>Lead the energy storage and thermal management element: battery, cooling, BMS and on-board charging for a robot that delivers 50 kW charging to parked EVs</li>
+										<li>Compared LFP, NMC, LTO and sodium-ion cells; selected an EVE LF90 LFP pack (130s2p, 416 V, 74.9 kWh) for cycle life, safety and cost</li>
+										<li>Built a Python electro-thermal model of a full working day, verified against hand calculations, to compare four cooling concepts</li>
+										<li>Optimised the selected liquid-chiller system: 29 °C coolant set-point, 29% less chiller energy while meeting the 30 °C average cell limit on a 40 °C day</li>
+									</ul>
+									<p class="links mt-2 mb-0">
+										<a href="assets/img/projects/ev_fig1.png" target="_blank" rel="noopener"><i class="fa fa-chart-line"></i> Day simulation</a>
+										<a href="assets/img/projects/ev_fig2.png" target="_blank" rel="noopener"><i class="fa fa-chart-line"></i> Cooling optimisation</a>
+										<a href="assets/img/projects/ev_fig3.png" target="_blank" rel="noopener"><i class="fa fa-th"></i> Cell layout</a>
+									</p>
+								</div>
+							</div>
+						</div>
+
+						<!-- Project: Composite ageing -->
+						<div class="col-md-6">
+							<div class="blog-item rounded bg-white">
+								<div class="details">
+									<ul class="list-inline meta mb-2 mt-0">
+										<li class="list-inline-item"><i class="fa fa-calendar"></i> Sep 2026 – present</li>
+										<li class="list-inline-item"><i class="fa fa-user"></i> Individual</li>
+									</ul>
+									<h4 class="my-0 title">Composite Ageing Analysis</h4>
+									<p class="tag-line mb-2">Individual Project, Year 3 · sponsored by Frazer-Nash Consultancy</p>
+									<ul>
+										<li>Characterising composite materials after accelerated ageing using FTIR spectroscopy and surface analysis, supervised by Prof John Watts</li>
+									</ul>
+								</div>
+							</div>
+						</div>
+
+						<!-- Project: Terrain delivery robot -->
+						<div class="col-md-6">
+							<div class="blog-item rounded bg-white">
+								<div class="thumb">
+									<a href="assets/img/projects/dme_robot.jpg" target="_blank" rel="noopener">
+										<img src="assets/img/projects/proj_dme.jpg" alt="The finished terrain delivery robot with its X-shaped delivery mechanism and gamepad controller"/>
+									</a>
+								</div>
+								<div class="details">
+									<ul class="list-inline meta mb-2 mt-0">
+										<li class="list-inline-item"><i class="fa fa-calendar"></i> Feb – May 2026</li>
+										<li class="list-inline-item"><i class="fa fa-users"></i> Team of 6</li>
+									</ul>
+									<h4 class="my-0 title">Terrain Delivery Robot</h4>
+									<p class="tag-line mb-2">Design, Make &amp; Evaluate, Year 2</p>
+									<ul>
+										<li>Designed, built and tested a remote-controlled 4-wheel RWD robot delivering payloads across sand, gravel, carpet and smooth floor; servo-driven X-shaped gravity-fed delivery mechanism, Arduino control, £101 build cost</li>
+										<li>Carried out wheel sizing calculations and component selection for terrain capability; the robot crossed all four terrain types without becoming stuck</li>
+										<li>Scored 80% in the design performance evaluation</li>
+									</ul>
+									<p class="links mt-2 mb-0">
+										<a href="assets/img/projects/dme_arena.jpg" target="_blank" rel="noopener"><i class="fa fa-image"></i> Test arena</a>
+										<a href="assets/img/projects/dme_cad.jpg" target="_blank" rel="noopener"><i class="fa fa-cube"></i> CAD model</a>
+									</p>
+								</div>
+							</div>
+						</div>
+
+						<!-- Project: Algae robot -->
+						<div class="col-md-6">
+							<div class="blog-item rounded bg-white">
+								<div class="thumb">
+									<img src="assets/img/projects/proj_algae.jpg" alt="CAD model of the twin-hull algae-removal robot"/>
+								</div>
+								<div class="details">
+									<ul class="list-inline meta mb-2 mt-0">
+										<li class="list-inline-item"><i class="fa fa-calendar"></i> Oct – Nov 2025</li>
+										<li class="list-inline-item"><i class="fa fa-users"></i> Team of 6</li>
+									</ul>
+									<h4 class="my-0 title">Autonomous Algae-Removal Robot</h4>
+									<p class="tag-line mb-2">Design Skills, Year 2 · conceptual design</p>
+									<ul>
+										<li>Concept for an autonomous twin-hull robot removing harmful algal blooms from UK inland lakes (37.7 kg, 8-hour operating time, LiDAR-based navigation)</li>
+										<li>Researched sensing components, specifying the short- and long-range LiDAR sensors for obstacle and algae detection</li>
+										<li>Evaluated three concepts against a design specification and selected the twin-hull design for its energy efficiency and wildlife safety</li>
+									</ul>
+								</div>
+							</div>
+						</div>
+
+						<!-- Project: Hoist CAD -->
+						<div class="col-md-6">
+							<div class="blog-item rounded bg-white">
+								<div class="thumb">
+									<a href="assets/documents/Hoist-Drawing-Set.pdf" target="_blank" rel="noopener">
+										<img src="assets/img/projects/proj_hoist.jpg" alt="Hoist assembly and three of its parts (bolt, plate, circlip) modelled in Fusion 360"/>
+									</a>
+								</div>
+								<div class="details">
+									<ul class="list-inline meta mb-2 mt-0">
+										<li class="list-inline-item"><i class="fa fa-calendar"></i> Dec 2024</li>
+										<li class="list-inline-item"><i class="fa fa-user"></i> Individual</li>
+									</ul>
+									<h4 class="my-0 title">CAD Assignment: Hoist Assembly</h4>
+									<p class="tag-line mb-2">Design &amp; Component Production, Year 1 · Autodesk Fusion 360</p>
+									<ul>
+										<li>Modelled an 11-component hoist assembly (pulley, shaft, hook, plates, fasteners)</li>
+										<li>Produced a full drawing set: A3 general assembly drawing with parts list, plus dimensioned detail drawings</li>
+									</ul>
+									<p class="links mt-2 mb-0"><a href="assets/documents/Hoist-Drawing-Set.pdf" target="_blank" rel="noopener"><i class="fa fa-file-pdf"></i> View drawing set (PDF)</a></p>
+								</div>
+							</div>
+						</div>
+
+						<!-- Project: Rainwater ML -->
+						<div class="col-md-6">
+							<div class="blog-item rounded bg-white">
+								<div class="thumb">
+									<img src="assets/img/projects/proj_rainwater.jpg" alt="Bar chart of R-squared scores for four machine learning algorithms; decision tree best at 0.82"/>
+								</div>
+								<div class="details">
+									<ul class="list-inline meta mb-2 mt-0">
+										<li class="list-inline-item"><i class="fa fa-calendar"></i> 2022 – 2023</li>
+										<li class="list-inline-item"><i class="fa fa-user"></i> Individual</li>
+									</ul>
+									<h4 class="my-0 title">Rainwater Harvesting Prediction (Machine Learning)</h4>
+									<p class="tag-line mb-2">Programming course with Asst. Prof. Onur Uğurlu · Python</p>
+									<ul>
+										<li>Predicted daily rainfall from 860 days of weather station data (Menemen, İzmir, 2021–2023) to estimate harvestable rainwater</li>
+										<li>Compared and tuned four algorithms in Python (k-NN, Decision Tree, Random Forest, SVM); the decision tree performed best (R² = 0.82)</li>
+										<li>Built as a tool for the family installation business: estimating rainfall at a site before a project, such as a new factory, to judge whether rainwater storage is worthwhile</li>
+									</ul>
+									<p class="links mt-2 mb-0">
+										<a href="assets/documents/Berk-Ozkan-PredictionRainwaterMLAlgorithm-Documentation.pdf" target="_blank" rel="noopener"><i class="fa fa-file-pdf"></i> Report</a>
+										<a href="https://github.com/berk-ozkan/RainwaterPrediction_ML" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code</a>
+										<a href="assets/img/projects/rainwater_flow.jpg" target="_blank" rel="noopener"><i class="fa fa-project-diagram"></i> Method</a>
+									</p>
+								</div>
+							</div>
+						</div>
+
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- SECTION: EXPERIENCE -->
+		<section id="experience" class="animated-section">
+			<div class="section-inner" data-simplebar>
+				<div class="container-fluid">
+
+					<h2 class="section-title">Experience</h2>
+
+					<div class="row gy-4">
+						<div class="col-12">
+							<div class="blog-item rounded bg-white">
+								<div class="row g-0">
+									<div class="col-md-5">
+										<div class="thumb h-100">
+											<img src="assets/img/profilepic_3.jpg" alt="Berk Ozkan on a construction site"/>
+										</div>
+									</div>
+									<div class="col-md-7">
+										<div class="details">
+											<h4 class="my-0 title">Oz-Ge Engineering, Turkey</h4>
+											<p class="tag-line mb-3">Mechanical installation contractor – heating, cooling and fire protection</p>
+
+											<ul class="list-inline meta mb-1 mt-0">
+												<li class="list-inline-item"><i class="fa fa-calendar"></i> 2026 – present</li>
+											</ul>
+											<p class="role mb-1">Engineering Assistant (part-time, remote)</p>
+											<ul class="mb-3">
+												<li>Prepare and format tender submissions for mechanical installation packages, turning engineers' technical inputs and material lists into clear, client-ready documents</li>
+												<li>Produce English-language versions of quotations for international clients</li>
+											</ul>
+
+											<ul class="list-inline meta mb-1 mt-0">
+												<li class="list-inline-item"><i class="fa fa-calendar"></i> Summers 2022 &amp; 2023</li>
+											</ul>
+											<p class="role mb-1">Site Intern</p>
+											<ul>
+												<li>Coordinated delivery of large equipment to site, arranging dates and times with suppliers and crane operators and overseeing offloading</li>
+												<li>Tracked daily subcontractor attendance on site</li>
+												<li>Observed hydrostatic pressure testing of sprinkler pipework and saw how poor-quality welds caused leaks</li>
+												<li>Took site measurements alongside the project architect to inform installation planning</li>
+												<li>Worked under construction site health &amp; safety procedures, including work for <a href="http://www.egeprofil.com.tr/" target="_blank" rel="noopener">Ege Profil</a></li>
+											</ul>
+										</div>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+
+				</div>
+			</div>
+		</section>
+
+		<!-- SECTION: EDUCATION -->
+		<section id="education" class="animated-section">
+			<div class="section-inner" data-simplebar>
+				<div class="container-fluid">
+
 					<h2 class="section-title">Education</h2>
 
 					<div class="row gy-4">
 
-						<!-- Öğe 1 -->
 						<div class="col-md-6">
 							<div class="blog-item rounded bg-white">
-								<div class="thumb">
-									<a href="https://www.isikkent.k12.tr/" class="blog-link" target="_blank">
-										<img src="assets/img/isikkentokullari.jpg"/>
-									</a>
-								</div>
 								<div class="details">
 									<ul class="list-inline meta mb-2 mt-0">
-										<li class="list-inline-item"><i class="fa fa-calendar"></i> September 2019 - Ongoing</li>
+										<li class="list-inline-item"><i class="fa fa-calendar"></i> Sep 2024 – Jun 2027 (expected)</li>
 									</ul>
-									<h2 class="title"><a href="https://www.isikkent.k12.tr/" target="_blank">Private Isikkent Anatolian High School</a></h4>
-									<p class="mb-0">Junior Student | Anticipated Graduation - June 2024</p>
-									<p class="mb-0">
-										<ul>
-											<li>Follow the Turkish Ministry of Education high school curriculum (Science-Math concentration)</li>
-											<li><b>Distinctions</b>: Honors and High Honors Certificate for Grades 9, 10 and 11</li>
-										</ul>
-									</p>
+									<h4 class="my-0 title"><a href="https://www.surrey.ac.uk/" target="_blank" rel="noopener">University of Surrey</a></h4>
+									<p class="role mb-2">BEng (Hons) Mechanical Engineering</p>
+									<p class="mb-0">Relevant modules: Energy Storage Systems · Modern Vehicle Systems Design · Powertrain Design &amp; Chassis Engineering · Design, Make &amp; Evaluate · Design Skills (incl. FEA and project management) · Numerical Methods &amp; Applied Programming</p>
+								</div>
+							</div>
+						</div>
+
+						<div class="col-md-6">
+							<div class="blog-item rounded bg-white">
+								<div class="details">
+									<ul class="list-inline meta mb-2 mt-0">
+										<li class="list-inline-item"><i class="fa fa-calendar"></i> Graduated Jun 2024</li>
+									</ul>
+									<h4 class="my-0 title"><a href="https://www.isikkent.k12.tr/" target="_blank" rel="noopener">Işıkkent Anatolian High School</a>, Turkey</h4>
+									<p class="role mb-2">Science &amp; Mathematics</p>
+									<p class="mb-0">Honours / High Honours certificate in every year (Grades 9–12)</p>
 								</div>
 							</div>
 						</div>
@@ -159,253 +368,11 @@
 			</div>
 		</section>
 
-		<!-- BÖLÜM: EXPERIENCE -->
-		<section id="experience" class="animated-section">
-			<div class="section-inner">
-				<div class="container-fluid">
-
-					<!-- BAŞLIK -->
-					<h2 class="section-title">Experience</h2>
-
-					<div class="row gy-4">
-
-						<!-- Öğe 1 -->
-						<div class="col-md-6">
-							<div class="blog-item rounded bg-white">
-								<div class="thumb">
-										<img src="assets/img/profilepic_3.jpg">
-								</div>
-								<div class="details">
-									<ul class="list-inline meta mb-2 mt-0">
-										<li class="list-inline-item"><i class="fa fa-calendar"></i> Summers of 2022 and 2023</li>
-									</ul>
-									<h4 class="my-0 title">OZ-GE Engineering</h4>
-									<p class="mb-0">INTERN</p>
-									<p class="mb-0">
-										<ul>
-											<li>Gained higher acquaintance with the business of an engineering subcontractor company concentrating on mechanical installation in new buildings and alteration work</li>
-											<li>Obtained a chance to experience both office and physical work</li>
-											<li>Observed the general series of tasks that need to be completed in a specific sequence for one of the well-known clients named <a href="http://www.egeprofil.com.tr/" target="_blank">Ege Profil</a> under supervision</li>
-											<li>Learned how to follow work safety rules in the construction field and their extreme importance while observing various technical works such as the installation of heating, cooling, and ventilation systems</li>
-										</ul>
-									</p>
-								</div>
-							</div>
-						</div>
-
-					</div>
-				</div>
-			</div>
-		</section>
-
-		<!-- BÖLÜM: ENRICHMENT -->
-		<section id="enrichment" class="animated-section">
-			<div class="section-inner">
-				<div class="container-fluid">
-
-					<!-- BAŞLIK -->
-					<h2 class="section-title">Academic Enrichment</h2>
-
-					<div class="row gy-4">
-
-						<!-- Öğe 1 -->
-						<div class="col-md-6">
-							<div class="blog-item rounded bg-white">
-								<div class="thumb">
-									<img src="assets/img/algorithm_pexels-markus-spiske-177598_169.jpg"/>
-								</div>
-								<div class="details">
-									<ul class="list-inline meta mb-2 mt-0">
-										<li class="list-inline-item"><i class="fa fa-calendar"></i> June 2022 - Ongoing</li>
-										<li class="list-inline-item"><i class="fa fa-file"></i> <a target="_blank" href="assets/documents/Berk-Ozkan-PredictionRainwaterMLAlgorithm-Documentation.pdf">Rainwater Prediction Algorithm Project Report</a></li>
-									</ul>
-									<h4 class="my-0 title">Algorithm Course</h4>
-									<p class="mb-0">
-										<ul>
-											<li>Take an algorithm course by Asst. Prof. Onur Ugurlu on computational problem solving and the basics of programming in C and machine learning using Python</li>
-											<li><a target="_blank" href="assets/documents/Berk-Ozkan-PredictionRainwaterMLAlgorithm-Documentation.pdf">Completed a final project on September 2023 <i class="fa fa-external-link-alt"></i></a>, predicting how much rainwater can be collected for energy harvesting based on previous real-life data using machine learning algorithms</li>
-										</ul>
-										<a href="https://github.com/berk-ozkan/RainwaterPrediction_ML" target="_blank"><i class="fa fa-external-link-alt"></i> Find my code on GitHub</a>
-									</p>
-								</div>
-							</div>
-						</div>
-
-						<!-- Öğe 2 -->
-						<div class="col-md-6">
-							<div class="blog-item rounded bg-white">
-								<div class="thumb">
-									<a href="https://liseyazokulu.khas.edu.tr/" class="blog-link" target="_blank">
-										<img src="assets/img/kadirhas_169.jpg"/>
-									</a>
-								</div>
-								<div class="details">
-									<ul class="list-inline meta mb-2 mt-0">
-										<li class="list-inline-item"><i class="fa fa-calendar"></i> July 2023</li>
-									</ul>
-									<h4 class="my-0 title"><a href="https://liseyazokulu.khas.edu.tr/" target="_blank">Kadir Has University Summer School</a></h4>
-									<p class="mb-0">
-										<ul>
-											<li>Attended the Augmented Mechanics course from Emeritus Prof. Dr. Nihat Berker and listened to lectures on topics such as vectors, motion, friction, gravity, and kinetic energy</li>
-										</ul>
-									</p>
-								</div>
-							</div>
-						</div>
-
-						<!-- Öğe 3 -->
-						<div class="col-md-6">
-							<div class="blog-item rounded bg-white">
-								<div class="thumb">
-									<a href="https://www.ucl.ac.uk/widening-participation/learners/year-12-and-13/ucl-study-prep" class="blog-link" target="_blank">
-										<img src="assets/img/flickr_SteveCadman_UCL_246302725_3183ce4954_k_169.jpg"/>
-									</a>
-								</div>
-								<div class="details">
-									<ul class="list-inline meta mb-2 mt-0">
-										<li class="list-inline-item"><i class="fa fa-calendar"></i> July 2023</li>
-									</ul>
-									<h4 class="my-0 title"><a href="https://www.ucl.ac.uk/widening-participation/learners/year-12-and-13/ucl-study-prep" target="_blank">University College London (UCL) Study Preparation Module</a></h4>
-									<p class="mb-0">
-										<ul>
-											<li>Took an online module developed by the UCL Institute of Education on university systems, how a university student should act, academic writing, citations, referencing and how to avoid plagiarism</li>
-										</ul>
-									</p>
-								</div>
-							</div>
-						</div>
-
-						<!-- Öğe 4 -->
-						<div class="col-md-6">
-							<div class="blog-item rounded bg-white">
-								<div class="thumb">
-									<a href="https://cariboutests.com/" class="blog-link" target="_blank">
-										<img src="assets/img/caribou.jpg"/>
-									</a>
-								</div>
-								<div class="details">
-									<ul class="list-inline meta mb-2 mt-0">
-										<li class="list-inline-item"><i class="fa fa-calendar"></i> 2019 - 2020</li>
-									</ul>
-									<h4 class="my-0 title"><a href="https://cariboutests.com/" target="_blank">The Caribou Mathematics Competition</a></h4>
-								</div>
-							</div>
-						</div>
-
-					</div>
-				</div>
-			</div>
-		</section>
-
-		<!-- BÖLÜM: SPORTS -->
-		<section id="sports" class="animated-section">
-			<div class="section-inner">
-				<div class="container-fluid">
-
-					<!-- BAŞLIK -->
-					<h2 class="section-title">Sports</h2>
-
-					<div class="row gy-4">
-
-						<!-- Öğe 1-->
-						<div class="col-md-4">
-							<div class="blog-item rounded bg-white">
-								<div class="thumb">
-									<img src="assets/img/trophies2.png"/>
-								</div>
-								<div class="details">
-									<h4 class="my-0 title">Licensed Tennis Player</h4>
-									<p class="mb-0">
-										<ul>
-											<li>Competed in various tournaments in my age group, both in individual and duo tracks as an advanced beginner</li>
-											<li>Ranked 2nd in the Individual 12-year-old Males Weekend Tournament held by the Turkish Tennis Federation on 16 January 2016</li>
-										</ul>
-									</p>
-								</div>
-							</div>
-						</div>
-
-						<!-- Öğe 2-->
-						<div class="col-md-4">
-							<div class="blog-item rounded bg-white">
-								<div class="thumb">
-									<img src="assets/img/basketball_pexels-edgar-colomba-2169302_169.jpg"/>
-								</div>
-								<div class="details">
-									<h4 class="my-0 title">Licensed Basketball Player</h4>
-								</div>
-							</div>
-						</div>
-
-						<!-- Öğe 3-->
-						<div class="col-md-4">
-							<div class="blog-item rounded bg-white">
-								<div class="thumb">
-									<img src="assets/img/surfing_169.jpg"/>
-								</div>
-								<div class="details">
-									<h4 class="my-0 title">Other</h4>
-									<p class="mb-0">
-										<ul>
-											<li>Swimming</li>
-											<li>Football</li>
-										</ul>
-								</div>
-							</div>
-						</div>
-
-					</div>
-				</div>
-			</div>
-		</section>
-
-		<!-- BÖLÜM: VOLUNTEERING -->
-		<section id="volunteering" class="animated-section">
-			<div class="section-inner">
-				<div class="container-fluid">
-
-					<!-- BAŞLIK -->
-					<h2 class="section-title">Volunteering</h2>
-
-					<div class="row gy-4">
-
-						<!-- Öğe 1 -->
-						<div class="col-md-6">
-							<div class="blog-item rounded bg-white">
-								<div class="details">
-									<ul class="list-inline meta mb-2 mt-0">
-										<li class="list-inline-item"><i class="fa fa-calendar"></i> 2021 - 2022</li>
-									</ul>
-									<h4 class="my-0 title">Isikkent High School Agriculture Club Member</h4>
-									<p class="mb-0">Sowed and reaped olives, packaged the harvest and sold them at a charity sale at school. The money raised was used to provide supplies to sister schools in the underprivileged regions of Turkey.</p>
-								</div>
-							</div>
-						</div>
-
-						<!-- Öğe 2 -->
-						<div class="col-md-6">
-							<div class="blog-item rounded bg-white">
-								<div class="details">
-									<ul class="list-inline meta mb-2 mt-0">
-										<li class="list-inline-item"><i class="fa fa-calendar"></i> 2021 - 2022</li>
-									</ul>
-									<h4 class="my-0 title">Isikkent High School Interact Club Member</h4>
-									<p class="mb-0">Delivered presentations to primary schoolers about the benefits and necessity of vaccination.</p>
-								</div>
-							</div>
-						</div>
-
-					</div>
-				</div>
-			</div>
-		</section>
-
-		<!-- BÖLÜM: SKILLS -->
+		<!-- SECTION: SKILLS -->
 		<section id="skills" class="animated-section">
-			<div class="section-inner">
+			<div class="section-inner" data-simplebar>
 				<div class="container-fluid">
 
-					<!-- BAŞLIK -->
 					<h2 class="section-title">Skills</h2>
 
 					<div class="row gy-4">
@@ -413,10 +380,13 @@
 						<div class="col-md-6">
 							<div class="blog-item rounded bg-white">
 								<div class="details">
-									<h4 class="my-0 title">Programming</h4>
+									<h4 class="my-0 title">Engineering &amp; Software</h4>
 									<ul>
-										<li>C</li>
-										<li>Python</li>
+										<li>Autodesk Fusion 360 – 3D modelling, assemblies, technical drawings</li>
+										<li>Python – engineering modelling and simulation</li>
+										<li>MATLAB, C</li>
+										<li>Microsoft Excel – engineering modelling</li>
+										<li>Microsoft Word – technical and tender documentation</li>
 									</ul>
 								</div>
 							</div>
@@ -427,25 +397,24 @@
 								<div class="details">
 									<h4 class="my-0 title">Languages</h4>
 									<ul>
-										<li>Turkish (Native)</li>
-										<li>English</li>
-										<li>French (Certified B1 from <a href="https://www.ifturquie.org/" target="_blank">DELF</a>)</li>
+										<li>Turkish – native</li>
+										<li>English – fluent</li>
+										<li>French – B1 (DELF)</li>
 									</ul>
 								</div>
 							</div>
 						</div>
 
 					</div>
-
+				</div>
 			</div>
 		</section>
 
-		<!-- BÖLÜM: CONTACT -->
+		<!-- SECTION: CONTACT -->
 		<section id="contact" class="animated-section">
-			<div class="section-inner">
+			<div class="section-inner" data-simplebar>
 				<div class="container-fluid">
 
-					<!-- BAŞLIK -->
 					<h2 class="section-title">Contact</h2>
 
 					<div class="row gy-4">
@@ -455,10 +424,19 @@
 								<span class="icon fa fa-envelope data-color data-bg-color" data-color="#FF6525" data-bg-color="#FFD9C9"></span>
 								<div class="details">
 									<h3 class="mb-0 mt-0">E-mail</h3>
-									<p class="mb-0">berkzkn22@gmail.com</p>
+									<p class="mb-0"><a href="mailto:berkozkan2005@gmail.com">berkozkan2005@gmail.com</a></p>
 								</div>
 							</div>
-							<div class="spacer d-md-none d-lg-none" data-height="30"></div>
+						</div>
+
+						<div class="col-md-4">
+							<div class="contact-item bg-white d-flex align-items-center">
+								<span class="icon fab fa-linkedin data-color data-bg-color" data-color="#0A66C2" data-bg-color="#D6E6F7"></span>
+								<div class="details">
+									<h3 class="mb-0 mt-0">LinkedIn</h3>
+									<p class="mb-0"><a href="https://www.linkedin.com/in/berkozkan2005/" target="_blank" rel="noopener">berkozkan2005</a></p>
+								</div>
+							</div>
 						</div>
 
 						<div class="col-md-4">
@@ -466,7 +444,7 @@
 								<span class="icon fa fa-map data-color data-bg-color" data-color="#FF3366" data-bg-color="#FFD5DF"></span>
 								<div class="details">
 									<h3 class="mb-0 mt-0">Location</h3>
-									<p class="mb-0">İzmir, Turkey</p>
+									<p class="mb-0">Guildford, UK</p>
 								</div>
 							</div>
 						</div>
@@ -479,7 +457,7 @@
 	</main>
 </div>
 
-<!-- SCRIPTLER -->
+<!-- SCRIPTS -->
 <script src="assets/js/jquery.min.js"></script>
 <script src="assets/js/popper.min.js"></script>
 <script src="assets/js/bootstrap.min.js"></script>
